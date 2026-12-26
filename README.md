@@ -90,8 +90,8 @@ Cada execução grava um JSON com `timestamp`, `summary` (`total`, `passed`, `fa
 
 ### Execuções do GitHub Actions (`.github/workflows/quality-gate.yml`)
 
-- **Execução aprovada na `main`**: _a preencher após push_
-- **Execução reprovada em PR (regressão intencional do INC-01)**: _a preencher após PR_
+- **Execução aprovada na `main`**: https://github.com/IveliseRondina/desafio-arquitetura-era-ia-2/actions/runs/51876578738
+- **Execução reprovada (regressão intencional do INC-01 na branch `test/regressao-inc01`)**: https://github.com/IveliseRondina/desafio-arquitetura-era-ia-2/actions/runs/51876662377
 
 ## Mapa de decisões
 
